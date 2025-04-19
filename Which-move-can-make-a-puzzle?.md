@@ -1,3 +1,5 @@
+## Initial position selection
+
 After the game was analyzed, all the moves can be broken down in different categories. For our purposes, we will look only at blunders. They can also be different kinds: a significant loss of the advantage (3.86 → -0.21) (this also implies falling into a forced checkmate) and losing a sequence of moves proved to be leading into a win. Due to our variant's nature, it's much easier to make puzzles out of the second kind. A win is a straight forward idea everyone can understand, meanwhile the first kind might have a solution beyond human comprehension.
 
 Games on Lichess are the main source of possible puzzles. The website provides analysis in the next format:

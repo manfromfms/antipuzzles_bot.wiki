@@ -1,0 +1,1 @@
+sqlite3 is the main database. The structure can be seen at https://drawsql.app/teams/normteam/diagrams/antipuzzles-bot.

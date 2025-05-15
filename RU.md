@@ -9,6 +9,10 @@ antichess_bot — телеграм бот с задачами по antichess. О
 2. Миттельшпиль
 3. Эндшпиль
 
+# Помощь проекту
+
+Сообщайте об ошибках в [issues](https://github.com/manfromfms/antipuzzles_bot/issues), исправляйте код и предлагайте идеи по развитию проекта!
+
 # Установка и запуск
 
 Исходный код распространяется под [GPL-3.0](https://github.com/manfromfms/antipuzzles_bot?tab=GPL-3.0-1-ov-file) лицензией.

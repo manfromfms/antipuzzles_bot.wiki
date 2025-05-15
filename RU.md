@@ -12,6 +12,7 @@ antichess_bot — телеграм бот с задачами по antichess. О
 
 ```
 python -m venv venv
+./venv/Scripts/activate
 pip isntall -r requirements.txt
 ```
 
